@@ -1,3 +1,48 @@
-### GET request to example server
-GET https://examples.http-client.intellij.net/get
-    ?generated-in=IntelliJ IDEA
+### Create a New Student
+POST http://localhost:8080/api/students
+{
+    "firstName": "Anil",
+    "lastName": "Tasupilli",
+    "email": "anil@example.com",
+    "enrollmentNumber": "21A91A05C4"    
+}
+
+### Create Another Student
+POST http://localhost:8080/api/students
+{
+    "firstName": "Rakesh",
+    "lastName": "Tasupilli",
+    "email": "rakesh@example.com",
+    "enrollmentNumber": "19A91A05H4"
+}
+
+### Create Another Student
+POST http://localhost:8080/api/students
+{
+    "firstName": "Anand",
+    "lastName": "Ganta",
+    "email": "anand@example.com",
+    "enrollmentNumber": "19A91A05G4"
+}
+
+### Retrive All Students
+GET http://localhost:8080/api/students
+
+### Add an Address for a Student by ID
+Replace {id} with the actual student ID (e.g., 6).
+POST http://localhost:8080/api/students/Id/address
+{
+  "street": "Main-Road",
+  "city": "Anaparthy",
+  "state": "Andhra Pradesh",
+  "zipCode": "533342"
+}
+
+### Retrive All Students
+GET http://localhost:8080/api/students
+
+### Delete All Students
+DELETE http://localhost:8080/api/students
+
+### Retrive All Students
+GET http://localhost:8080/api/students
